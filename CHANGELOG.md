@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.2](https://github.com/kitten-lily/presence-bridge/compare/v0.3.1...v0.3.2) - 2026-12-11
+
+### Dependencies
+
+- *(deps)* update rust crate serde to v1.0.230
+- *(deps)* update rust crate serde_json to v1.0.157 [security]
+- *(deps)* update rust crate ureq to v3.6.0
+- *(deps)* update rust crate ureq to v3.5.2
+
 ## [0.3.1](https://github.com/kitten-lily/presence-bridge/compare/v0.3.0...v0.3.1) - 2026-11-03
 
 ### Dependencies
