@@ -21,7 +21,7 @@ jobs:
       - uses: jdx/mise-action@186c1e6956aee58542de6e7351b962c1cfdb5f59 # v5.9.0
         with:
           # renovate: datasource=github-releases depName=jdx/mise
-          version: 2026.12.22
+          version: 2026.12.23
 
       - name: Build static binary archive
         run: mise run release-assets --tag "$GITHUB_REF_NAME"
